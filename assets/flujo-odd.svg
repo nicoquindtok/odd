@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 220" width="1100" height="220" role="img" aria-label="Flujo de trabajo ODD">
+  <rect width="1100" height="220" rx="14" fill="#0f0f11"/>
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#d4d4d8" letter-spacing="1">FLUJO DE TRABAJO // ODD</text>
+
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <rect x="40" y="78" width="220" height="90" rx="10" fill="#18181b" stroke="#71717a" stroke-width="1.5"/>
+    <text x="150" y="114" font-size="15" font-weight="700" fill="#ffffff">1. Evaluar intención</text>
+    <text x="150" y="140" font-size="12" fill="#a1a1aa">Consulta o cambio · Riesgo</text>
+
+    <rect x="305" y="78" width="220" height="90" rx="10" fill="#1f1f23" stroke="#a1a1aa" stroke-width="1.5"/>
+    <text x="415" y="114" font-size="15" font-weight="700" fill="#ffffff">2. Actuar en proporción</text>
+    <text x="415" y="140" font-size="12" fill="#d4d4d8">Directo o con micro-plan</text>
+
+    <rect x="570" y="78" width="220" height="90" rx="10" fill="#18181b" stroke="#71717a" stroke-width="1.5"/>
+    <text x="680" y="114" font-size="15" font-weight="700" fill="#ffffff">3. Verificar cambio</text>
+    <text x="680" y="140" font-size="12" fill="#a1a1aa">git diff y prueba mínima</text>
+
+    <rect x="835" y="78" width="225" height="90" rx="10" fill="#27272a" stroke="#e4e4e7" stroke-width="1.8"/>
+    <text x="947" y="114" font-size="15" font-weight="700" fill="#ffffff">4. Cerrar con criterio</text>
+    <text x="947" y="140" font-size="12" fill="#e4e4e7">Actualizar roadmap si aplica</text>
+  </g>
+
+  <path d="M260 123 H305 M525 123 H570 M790 123 H835" stroke="#a1a1aa" stroke-width="2" fill="none"/>
+</svg>

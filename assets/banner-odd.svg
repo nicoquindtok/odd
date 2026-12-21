@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ODD — Nico Quindt: Organic-Driven Development">
+  <defs>
+    <linearGradient id="odd-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <pattern id="odd-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#3f3f46" stroke-width="0.6" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#odd-bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#odd-grid)"/>
+  <rect x="44" y="48" width="1112" height="224" rx="12" fill="none" stroke="#71717a" stroke-width="1.2" opacity="0.5"/>
+  <g transform="translate(88, 98)">
+    <rect x="0" y="0" width="96" height="28" rx="14" fill="#27272a" stroke="#a1a1aa" stroke-width="1"/>
+    <text x="48" y="18" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#e4e4e7" letter-spacing="1.5">ODD // MIT</text>
+    <text x="0" y="78" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="-0.5">ODD — Nico Quindt</text>
+    <text x="0" y="116" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" fill="#d4d4d8">Organic-Driven Development adaptable a la complejidad y al riesgo, sin burocracia innecesaria.</text>
+    <text x="0" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#a1a1aa">Evaluar  ·  Ejecutar lo simple  ·  Cuidar lo crítico  ·  nicoquindt.com</text>
+  </g>
+</svg>
